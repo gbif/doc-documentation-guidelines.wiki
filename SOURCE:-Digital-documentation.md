@@ -1,3 +1,5 @@
+EDIT, MINE AND UPDATE AS NECESSARY: INFO NOT CURRENT AS-IS
+
 An initial overview and how-to on the GBIF Secretariat's new system for producing, publishing and maintaining up-to-date documentation for data publishers and data users
 
 To strengthen key skills, GBIF needs to develop and maintain a comprehensive set of clear reference information and training materials that support all GBIF audiences. Since 2016, the Secretariat has been upgrading documentation to deliver this comprehensive resource, first via concise explanatory text materials (including numerous translations by network members into French, Portuguese, Spanish, Chinese, Japanese and Russian). 
